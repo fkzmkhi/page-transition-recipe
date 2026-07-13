@@ -4,7 +4,7 @@
   align-items: center;
   padding: var(--space-20) var(--space-32);
   background-color: var(--color-background);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid var(--color-white-8);
   color: var(--color-foreground);
 
   @media (max-width: 600px) {
@@ -30,11 +30,11 @@
   a {
     font-size: 0.9rem;
     font-weight: 500;
-    color: rgba(255, 255, 255, 0.6);
+    color: var(--color-white-60);
     transition: var(--transition-color);
 
     &:hover {
-      color: #ffffff;
+      color: var(--color-white);
     }
 
     &.active {
@@ -52,14 +52,14 @@
 
 .label {
   font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.4);
+  color: var(--color-white-40);
 }
 
 .select {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--color-white-5);
+  border: 1px solid var(--color-white-10);
   border-radius: var(--radius-8);
-  color: #ffffff;
+  color: var(--color-white);
   padding: var(--space-8) var(--space-28) var(--space-8) var(--space-12);
   font-size: 0.85rem;
   font-weight: 500;
@@ -72,7 +72,7 @@
   transition: var(--transition-border);
 
   &:hover {
-    border-color: rgba(255, 255, 255, 0.2);
+    border-color: var(--color-white-20);
   }
 
   &:focus {
@@ -80,7 +80,7 @@
   }
 
   option {
-    background: #111116;
-    color: #ffffff;
+    background: var(--color-dark-card-dropdown);
+    color: var(--color-white);
   }
 }
