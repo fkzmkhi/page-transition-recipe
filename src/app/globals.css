@@ -1,11 +1,57 @@
 :root {
-  --background: #050508;
-  --foreground: #f4f4f7;
-  --accent-cyan: #00f2fe;
-  --accent-blue: #4facfe;
-  --accent-purple: #7f00ff;
-  --card-bg: rgba(255, 255, 255, 0.03);
-  --card-border: rgba(255, 255, 255, 0.06);
+  /* Design Tokens - Colors */
+  --color-background: #050508;
+  --color-foreground: #f4f4f7;
+  --color-accent-cyan: #00f2fe;
+  --color-accent-blue: #4facfe;
+  --color-accent-purple: #7f00ff;
+  --color-card-bg: rgba(255, 255, 255, 0.03);
+  --color-card-border: rgba(255, 255, 255, 0.06);
+
+  /* Spacing Scale (Multiples of 4px) */
+  --space-4: 0.25rem;   /* 4px */
+  --space-8: 0.5rem;    /* 8px */
+  --space-12: 0.75rem;  /* 12px */
+  --space-16: 1rem;     /* 16px */
+  --space-20: 1.25rem;  /* 20px */
+  --space-24: 1.5rem;   /* 24px */
+  --space-28: 1.75rem;  /* 28px */
+  --space-32: 2rem;     /* 32px */
+  --space-36: 2.25rem;  /* 36px */
+  --space-40: 2.5rem;   /* 40px */
+  --space-48: 3rem;     /* 48px */
+  --space-64: 4rem;     /* 64px */
+  --space-80: 5rem;     /* 80px */
+  --space-96: 6rem;     /* 96px */
+  --space-128: 8rem;    /* 128px */
+
+  /* Border Radius Scale (Multiples of 4px) */
+  --radius-4: 4px;      /* 4px */
+  --radius-8: 8px;      /* 8px */
+  --radius-12: 12px;    /* 12px */
+  --radius-16: 16px;    /* 16px */
+  --radius-20: 20px;    /* 20px */
+  --radius-24: 24px;    /* 24px */
+  --radius-28: 28px;    /* 28px */
+
+  /* Transition Scale */
+  --transition-fast: all 0.2s ease;
+  --transition-normal: all 0.3s ease;
+  --transition-color: color 0.2s ease;
+  --transition-border: border-color 0.2s ease;
+
+  /* Typography Scale */
+  --font-size-xs: 0.8rem;
+  --font-size-sm: 0.9rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.05rem;
+  --font-size-xl: 1.2rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.8rem;
+  --font-size-4xl: 2rem;
+  --font-size-5xl: 2.5rem;
+  --font-size-6xl: 3rem;
+  --font-size-7xl: 3.5rem;
 }
 
 * {
@@ -23,8 +69,8 @@ body {
 
 body {
   min-height: 100%;
-  color: var(--foreground);
-  background: var(--background);
+  color: var(--color-foreground);
+  background: var(--color-background);
   background-image: 
     radial-gradient(at 0% 0%, rgba(127, 0, 255, 0.07) 0px, transparent 50%),
     radial-gradient(at 100% 100%, rgba(0, 242, 254, 0.07) 0px, transparent 50%);
@@ -39,18 +85,18 @@ a {
   text-decoration: none;
 }
 
-/* Beautiful custom scrollbar */
+/* Custom scrollbar using 4px spacing */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: var(--space-8);
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--background);
+  background: var(--color-background);
 }
 
 ::-webkit-scrollbar-thumb {
   background: rgba(255, 255, 255, 0.1);
-  border-radius: 4px;
+  border-radius: var(--radius-4);
 }
 
 ::-webkit-scrollbar-thumb:hover {

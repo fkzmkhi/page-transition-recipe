@@ -2,21 +2,21 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 4rem 2rem;
+  padding: var(--space-64) var(--space-32);
   max-width: 1000px;
   margin: 0 auto;
 }
 
 .hero {
   text-align: center;
-  padding: 6rem 1rem 4rem 1rem;
+  padding: var(--space-96) var(--space-16) var(--space-64) var(--space-16);
   max-width: 800px;
 
   h1 {
     font-size: 3rem;
     font-weight: 800;
     letter-spacing: -1px;
-    margin-bottom: 1.5rem;
+    margin-bottom: var(--space-24);
     background: linear-gradient(135deg, #ffffff 40%, #a2a2bd 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -31,22 +31,22 @@
 
 .section {
   width: 100%;
-  padding: 4rem 0;
+  padding: var(--space-64) 0;
   border-top: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 .card {
-  background: var(--card-bg);
-  border: 1px solid var(--card-border);
-  border-radius: 16px;
-  padding: 2.5rem;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-16);
+  padding: var(--space-40);
   max-width: 700px;
   margin: 0 auto;
 
   h2 {
     font-size: 1.5rem;
     font-weight: 700;
-    margin-bottom: 1rem;
+    margin-bottom: var(--space-16);
     color: #ffffff;
   }
 
@@ -54,7 +54,7 @@
     font-size: 0.95rem;
     color: rgba(255, 255, 255, 0.65);
     line-height: 1.7;
-    margin-bottom: 1.2rem;
+    margin-bottom: var(--space-12);
   }
 
   ul {
@@ -62,8 +62,8 @@
     padding-left: 0;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0.8rem;
-    margin-top: 1.5rem;
+    gap: var(--space-8);
+    margin-top: var(--space-24);
 
     @media (max-width: 480px) {
       grid-template-columns: 1fr;
@@ -75,11 +75,11 @@
     color: rgba(255, 255, 255, 0.8);
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: var(--space-8);
 
     &::before {
       content: '✦';
-      color: var(--accent-cyan);
+      color: var(--color-accent-cyan);
       font-size: 0.75rem;
     }
   }
