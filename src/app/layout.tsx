@@ -6,6 +6,7 @@ import "./globals.css";
 import EmotionRegistry from "./registry";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import styles from "./layout.module.scss";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,9 +27,9 @@ export default function RootLayout({
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body>
         <EmotionRegistry>
-          <div style={{ display: "flex", flexDirection: "column", minHeight: "100vh" }}>
+          <div className={styles.appContainer}>
             <Header />
-            <main style={{ flex: 1 }}>
+            <main className={styles.mainContent}>
               {children}
             </main>
             <Footer />

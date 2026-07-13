@@ -1,20 +1,12 @@
-'use client';
+"use client";
 
-import React from 'react';
-import styled from '@emotion/styled';
-import { motion } from 'framer-motion';
-
-const MainContainer = styled.div`
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 50vh;
-  color: ${props => props.theme.colors.text};
-`;
+import React from "react";
+import { motion } from "framer-motion";
+import styles from "./page.module.scss";
 
 export default function Home() {
   return (
-    <MainContainer>
+    <div className={styles.mainContainer}>
       <motion.div
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
@@ -22,6 +14,6 @@ export default function Home() {
       >
         <h2>Welcome to Page Transition Recipe</h2>
       </motion.div>
-    </MainContainer>
+    </div>
   );
 }
