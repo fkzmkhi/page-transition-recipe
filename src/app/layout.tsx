@@ -7,6 +7,7 @@ import EmotionRegistry from "./registry";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import styles from "./layout.module.scss";
+import { AnimationProvider } from "@/context/AnimationContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,13 +28,15 @@ export default function RootLayout({
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body>
         <EmotionRegistry>
-          <div className={styles.appContainer}>
-            <Header />
-            <main className={styles.mainContent}>
-              {children}
-            </main>
-            <Footer />
-          </div>
+          <AnimationProvider>
+            <div className={styles.appContainer}>
+              <Header />
+              <main className={styles.mainContent}>
+                {children}
+              </main>
+              <Footer />
+            </div>
+          </AnimationProvider>
         </EmotionRegistry>
       </body>
     </html>
